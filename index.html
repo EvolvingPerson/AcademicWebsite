@@ -1359,6 +1359,7 @@
         .portfolio-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 1.5rem; }
         .portfolio-list a { display: flex; align-items: baseline; gap: 0.75rem; padding: 0.8rem 1rem; border: 1px solid var(--border-light); border-left: 4px solid var(--primary-navy); border-radius: 10px; background: var(--bg-white); color: var(--primary-navy); font-family: var(--serif); font-weight: 600; font-size: 1.05rem; line-height: 1.35; text-decoration: none; transition: border-color 0.2s, box-shadow 0.2s; }
         .portfolio-list a:hover { border-left-color: var(--gold-accent); box-shadow: 0 4px 20px rgba(8, 145, 178, 0.1); }
+        .portfolio-list a::before { content: ""; flex: 0 0 auto; width: 0.55rem; height: 0.55rem; background: var(--gold-accent); transform: rotate(45deg) translateY(-0.1rem); border-radius: 1px; }
         .portfolio-list .pcard-num { flex: 0 0 auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin-bottom: 0; }
         .proposal-list { list-style: none; display: grid; gap: 1rem; }
         .proposal-list li { line-height: 1.65; color: var(--text-body); padding-left: 1rem; border-left: 3px solid var(--gold-accent); }
@@ -1558,17 +1559,16 @@
 
             <div class="portfolio-preview">
                 <div class="portfolio-head"><h3>Dating App Research Portfolio</h3><a href="research-portfolio.html">View the full portfolio &rarr;</a></div>
-                <p class="portfolio-intro">Eight manuscripts on digital harm, queer space, race, platform safety, and measurement. Choose one to read its summary.</p>
-                <ol class="portfolio-list">
-                    <li><a href="research-portfolio.html#paper-01"><span class="pcard-num">01</span>Digital Hetrification and Double Displacement</a></li>
-                    <li><a href="research-portfolio.html#paper-02"><span class="pcard-num">02</span>Safer Than Before?</a></li>
-                    <li><a href="research-portfolio.html#paper-03"><span class="pcard-num">03</span>Risk Factors, Protective Action, and the Frequency to Distress Dissociation</a></li>
-                    <li><a href="research-portfolio.html#paper-04"><span class="pcard-num">04</span>Development and Validation of the DIHS-6D</a></li>
-                    <li><a href="research-portfolio.html#paper-05"><span class="pcard-num">05</span>Development and Validation of the DAHRSES</a></li>
-                    <li><a href="research-portfolio.html#paper-06"><span class="pcard-num">06</span>What Doesn't Kill You Does Not Make You Stronger</a></li>
-                    <li><a href="research-portfolio.html#paper-07"><span class="pcard-num">07</span>The Black Safety Tax</a></li>
-                    <li><a href="research-portfolio.html#paper-08"><span class="pcard-num">08</span>Overlooked</a></li>
-                </ol>
+                <p class="portfolio-intro">Selected manuscripts on digital harm, race, platform safety, and measurement. Choose one to read its summary.</p>
+                <ul class="portfolio-list">
+                    <li><a href="research-portfolio.html#paper-02">Safer Than Before?</a></li>
+                    <li><a href="research-portfolio.html#paper-03">Risk Factors, Protective Action, and the Frequency to Distress Dissociation</a></li>
+                    <li><a href="research-portfolio.html#paper-04">Development and Validation of the DIHS-6D</a></li>
+                    <li><a href="research-portfolio.html#paper-05">Development and Validation of the DAHRSES</a></li>
+                    <li><a href="research-portfolio.html#paper-06">What Doesn't Kill You Does Not Make You Stronger</a></li>
+                    <li><a href="research-portfolio.html#paper-07">The Black Safety Tax</a></li>
+                    <li><a href="research-portfolio.html#paper-08">Overlooked</a></li>
+                </ul>
             </div>
 
             <p class="pub-more pub-more-home"><a href="publications.html">All publications &rarr;</a> &nbsp;&middot;&nbsp; <a href="Vincent_Jones_CV.pdf" target="_blank" rel="noopener">CV &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://orcid.org/0000-0002-1220-6976" target="_blank" rel="noopener">ORCID &rarr;</a></p>
