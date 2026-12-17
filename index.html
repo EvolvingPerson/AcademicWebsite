@@ -430,7 +430,9 @@
             font-weight: 600;
             margin-bottom: 1.25rem;
         }
-        .edu-row { display: grid; grid-template-columns: 1fr 240px; gap: 3.5rem; align-items: center; margin-top: 3rem; padding-top: 2.5rem; border-top: 1px solid var(--border-light); }
+        .edu-row { display: grid; grid-template-columns: 240px 1fr; gap: 3.5rem; align-items: center; margin-top: 2.25rem; padding-top: 2.25rem; border-top: 1px solid var(--border-light); }
+        .about-solo { display: block; }
+        .about-solo .about-text { max-width: 980px; }
         .edu-row .credentials { margin-top: 0; padding-top: 0; border-top: none; }
         .edu-photo img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center bottom; border-radius: 12px; box-shadow: 0 4px 40px rgba(0,0,0,0.06); }
         @media (max-width: 1024px) { .edu-row { grid-template-columns: 1fr; gap: 2rem; } .edu-photo { max-width: 240px; order: -1; } }
@@ -566,6 +568,15 @@
             text-align: center;
             max-width: 640px;
             margin: 0 auto;
+        }
+        .contact-wrap { display: grid; grid-template-columns: 220px 1fr; gap: 3.5rem; align-items: center; max-width: 900px; margin: 0 auto; }
+        .contact-wrap .contact-line { text-align: left; margin: 0; }
+        .contact-wrap h2 { margin-bottom: 1rem; }
+        .contact-photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 12px; border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 12px 40px rgba(0,0,0,0.3); }
+        @media (max-width: 768px) {
+            .contact-wrap { grid-template-columns: 1fr; gap: 2rem; justify-items: center; }
+            .contact-wrap .contact-line { text-align: center; }
+            .contact-photo { max-width: 200px; }
         }
 
         .contact-line p {
@@ -1445,10 +1456,7 @@
     <section id="about" class="about">
         <div class="container">
             <h2>About</h2>
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="about-photo-2026.jpg" alt="Dr. Vincent Jones II" loading="lazy">
-                </div>
+            <div class="about-content about-solo">
                 <div class="about-text">
                     <p>Dr. Vincent Jones II is an Assistant Professor of Community Health and Director of the Health Promotion Center at York College, The City University of New York. His research sits at the intersection of e-health, digital environments, and public health equity. He studies what happens to people on dating apps: how often harm occurs, how much it hurts, who is affected most, and what helps people respond.</p>
                     
@@ -1459,6 +1467,9 @@
                 </div>
             </div>
             <div class="edu-row">
+                <figure class="edu-photo">
+                    <img src="graduation-photo.jpg" alt="Dr. Vincent Jones II in doctoral regalia at Teachers College, Columbia University" loading="lazy">
+                </figure>
                 <div class="education-text">
                     <h3>Education and Credentials</h3>
                             <div class="credentials">
@@ -1484,9 +1495,6 @@
                                 </div>
                             </div>
                 </div>
-                <figure class="edu-photo">
-                    <img src="graduation-photo.jpg" alt="Dr. Vincent Jones II in doctoral regalia at Teachers College, Columbia University" loading="lazy">
-                </figure>
             </div>
         </div>
     </section>
@@ -1680,11 +1688,14 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2>Get in Touch</h2>
+            <div class="contact-wrap">
+            <img class="contact-photo" src="about-photo-2026.jpg" alt="Dr. Vincent Jones II" loading="lazy">
             <div class="contact-line">
+                <h2>Get in Touch</h2>
                 <p>For speaking invitations, media inquiries, and research collaboration, write to Dr. Jones directly.</p>
                 <a href="mailto:vjones1@york.cuny.edu" class="btn btn-primary">vjones1@york.cuny.edu</a>
                 <p class="contact-also">Also on <a href="https://www.linkedin.com/in/vincentjonesii/" target="_blank" rel="noopener">LinkedIn</a> and <a href="https://orcid.org/0000-0002-1220-6976" target="_blank" rel="noopener">ORCID</a></p>
+            </div>
             </div>
         </div>
     </section>
