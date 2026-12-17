@@ -1314,7 +1314,7 @@
         .portfolio-intro { color: var(--text-light); margin-bottom: 1.5rem; }
         .portfolio-cards { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.25rem; }
         .pcard { grid-column: span 2; display: flex; flex-direction: column; background: var(--bg-white); border: 1px solid var(--border-light); border-top: 4px solid var(--primary-navy); border-radius: 12px; padding: 1.5rem; text-decoration: none; color: inherit; transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s; }
-        .pcard:nth-child(4) { grid-column: 2 / span 2; }
+        .pcard:nth-child(7) { grid-column: 2 / span 2; }
         .pcard:hover { transform: translateY(-2px); box-shadow: 0 6px 30px rgba(8, 145, 178, 0.12); border-top-color: var(--gold-accent); }
         .pcard-num { align-self: flex-start; background: var(--gold-accent); color: var(--primary-navy); font-weight: 700; font-size: 0.8rem; padding: 0.2rem 0.6rem; border-radius: 6px; margin-bottom: 0.9rem; }
         .pcard h4 { font-family: var(--serif); color: var(--primary-navy); font-size: 1.15rem; font-weight: 600; line-height: 1.3; margin-bottom: 0.4rem; }
@@ -1323,8 +1323,7 @@
         .pcard-more { margin-top: 1rem; font-size: 0.92rem; }
         @media (max-width: 1024px) {
             .portfolio-cards { grid-template-columns: 1fr 1fr; }
-            .pcard, .pcard:nth-child(4) { grid-column: auto; }
-            .pcard:nth-child(5) { grid-column: 1 / -1; }
+            .pcard, .pcard:nth-child(7) { grid-column: auto; }
         }
         .swipe-hint { display: none; }
         @media (max-width: 768px) {
@@ -1344,7 +1343,7 @@
             }
             .portfolio-cards::-webkit-scrollbar, .course-grid::-webkit-scrollbar { display: none; }
             .portfolio-cards { grid-template-columns: none; grid-auto-columns: 82%; gap: 1rem; }
-            .pcard, .pcard:nth-child(4), .pcard:nth-child(5) { grid-column: auto; scroll-snap-align: start; }
+            .pcard, .pcard:nth-child(7) { grid-column: auto; scroll-snap-align: start; }
             .course-grid { grid-template-columns: none; grid-template-rows: repeat(2, auto); grid-auto-columns: 44%; gap: 0.75rem; }
             .course-grid li { scroll-snap-align: start; padding: 0.85rem 1rem; }
             .course-grid .course-desc, .course-grid .course-link { display: none; }
@@ -1509,14 +1508,17 @@
 
             <div class="portfolio-preview">
                 <div class="portfolio-head"><h3>Dating App Research Portfolio</h3><a href="research-portfolio.html">View the full portfolio &rarr;</a></div>
-                <p class="portfolio-intro">Five manuscripts examining digital harm, queer space, platform safety, and measurement science in dating applications.</p>
-                <p class="swipe-hint" aria-hidden="true">Swipe to see all five &rarr;</p>
+                <p class="portfolio-intro">Eight manuscripts examining digital harm, queer space, race, platform safety, and measurement science in dating applications.</p>
+                <p class="swipe-hint" aria-hidden="true">Swipe to see all eight &rarr;</p>
                 <div class="portfolio-cards">
                     <a class="pcard" href="research-portfolio.html#paper-01"><span class="pcard-num">01</span><h4>Digital Hetrification and Double Displacement</h4><p class="pcard-authors">Vincent A. Jones II, Ed.D.; Laurie Essig, Ph.D.</p><p>When straight users flood queer dating spaces like Grindr, they bring mainstream norms with them and erode what made those spaces safe in the first place. We call this digital hetrification.</p><span class="pcard-more">Read more &rarr;</span></a>
                     <a class="pcard" href="research-portfolio.html#paper-02"><span class="pcard-num">02</span><h4>Safer Than Before?</h4><p class="pcard-authors">Vincent Jones II; Celeta Vanderpool; Erela Datuowei; Apeksha Mewani, Ed.D.; Erin Toussaint Jacques, Ph.D., Ed.D.</p><p>We tracked safety features across 24 dating platforms over a year. Not one protects users after they report abuse, and most charge extra for basic safety tools.</p><span class="pcard-more">Read more &rarr;</span></a>
                     <a class="pcard" href="research-portfolio.html#paper-03"><span class="pcard-num">03</span><h4>Risk Factors, Protective Action, and the Frequency to Distress Dissociation</h4><p class="pcard-authors">Vincent Jones II; Erin Toussaint Jacques, Ph.D., Ed.D.; Apeksha Mewani, Ed.D.</p><p>The harms that happen most often on dating apps are not the ones that hurt people the most. We call this the frequency to distress dissociation, and it means platforms are measuring the wrong things.</p><span class="pcard-more">Read more &rarr;</span></a>
                     <a class="pcard" href="research-portfolio.html#paper-04"><span class="pcard-num">04</span><h4>Development and Validation of the DIHS-6D</h4><p class="pcard-authors">Vincent Jones II; Erin Toussaint Jacques, Ph.D., Ed.D.; Apeksha Mewani, Ed.D.</p><p>The first validated tool designed to measure what actually happens to people on dating apps, covering six domains of harm from harassment to stalking. No such instrument existed before.</p><span class="pcard-more">Read more &rarr;</span></a>
                     <a class="pcard" href="research-portfolio.html#paper-05"><span class="pcard-num">05</span><h4>Development and Validation of the DAHRSES</h4><p class="pcard-authors">Vincent Jones II; Erin Toussaint Jacques, Ph.D., Ed.D.; Apeksha Mewani, Ed.D.</p><p>A tool that measures whether people believe they can handle harmful situations on dating apps. Those who do are more likely to take protective action, which means these skills can be taught.</p><span class="pcard-more">Read more &rarr;</span></a>
+                    <a class="pcard" href="research-portfolio.html#paper-06"><span class="pcard-num">06</span><h4>What Doesn't Kill You Does Not Make You Stronger</h4><p class="pcard-authors">Vincent Jones II; Khalid J. Tellis, MS.Ed., MSSW; Apeksha Mewani, Ed.D.</p><p>Users who faced many different kinds of harm on dating apps felt less able to respond, even when the harm they faced was no more intense. The range of harm was associated with confidence while its intensity was not.</p><span class="pcard-more">Read more &rarr;</span></a>
+                    <a class="pcard" href="research-portfolio.html#paper-07"><span class="pcard-num">07</span><h4>The Black Safety Tax</h4><p class="pcard-authors">Vincent Jones II; Khalid J. Tellis, MS.Ed., MSSW; Apeksha Mewani, Ed.D.</p><p>Black dating app users take more steps to protect themselves than other users. Part of that extra effort remains even at equal levels of harm and confidence, a hidden cost we call the Black safety tax.</p><span class="pcard-more">Read more &rarr;</span></a>
+                    <a class="pcard" href="research-portfolio.html#paper-08"><span class="pcard-num">08</span><h4>Overlooked</h4><p class="pcard-authors">Vincent Jones II; Khalid J. Tellis, MS.Ed., MSSW; Apeksha Mewani, Ed.D.</p><p>Black men on dating apps face harm at levels close to those women report, including fetishizing comments and romance scams. Their protective responses and bother ratings look more like those of other men, which makes their risk easy to miss.</p><span class="pcard-more">Read more &rarr;</span></a>
                 </div>
             </div>
 
