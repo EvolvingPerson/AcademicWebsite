@@ -1312,6 +1312,15 @@
         .portfolio-head h3 { font-family: var(--serif); color: var(--primary-navy); font-size: 1.6rem; font-weight: 600; }
         .portfolio-head a, .pcard-more { color: var(--rich-teal); font-weight: 600; text-decoration: none; }
         .portfolio-intro { color: var(--text-light); margin-bottom: 1.5rem; }
+        .portfolio-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 1.5rem; }
+        .portfolio-list a { display: flex; align-items: baseline; gap: 0.75rem; padding: 0.8rem 1rem; border: 1px solid var(--border-light); border-left: 4px solid var(--primary-navy); border-radius: 10px; background: var(--bg-white); color: var(--primary-navy); font-family: var(--serif); font-weight: 600; font-size: 1.05rem; line-height: 1.35; text-decoration: none; transition: border-color 0.2s, box-shadow 0.2s; }
+        .portfolio-list a:hover { border-left-color: var(--gold-accent); box-shadow: 0 4px 20px rgba(8, 145, 178, 0.1); }
+        .portfolio-list .pcard-num { flex: 0 0 auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin-bottom: 0; }
+        .proposal-list { list-style: none; display: grid; gap: 1rem; }
+        .proposal-list li { line-height: 1.65; color: var(--text-body); padding-left: 1rem; border-left: 3px solid var(--gold-accent); }
+        .proposal-list b { color: var(--primary-navy); }
+        .proposal-list .meta { display: inline; font-style: italic; color: var(--text-light); }
+        @media (max-width: 768px) { .portfolio-list { grid-template-columns: 1fr; } }
         .portfolio-cards { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.25rem; }
         .pcard { grid-column: span 2; display: flex; flex-direction: column; background: var(--bg-white); border: 1px solid var(--border-light); border-top: 4px solid var(--primary-navy); border-radius: 12px; padding: 1.5rem; text-decoration: none; color: inherit; transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s; }
         .pcard:nth-child(7) { grid-column: 2 / span 2; }
@@ -1428,9 +1437,7 @@
                 <div class="about-text">
                     <p>Dr. Vincent Jones II is an Assistant Professor of Community Health and Director of the Health Promotion Center at York College, The City University of New York. His research sits at the intersection of e-health, digital environments, and public health equity. He studies what happens to people on dating apps: how often harm occurs, how much it hurts, who is affected most, and what helps people respond.</p>
                     
-                    <p>With colleagues at York and Lehman, he developed two validated instruments for this work: the Dating-App Interpersonal Harm Scale, which measures six kinds of harm and how much each one hurts, and the Dating-App Harm Response Self-Efficacy Scale, which measures confidence in responding. His current projects extend that work to platform safety policy, to the people least able to ask for help, and to harm from AI agents. Alongside the research, he writes for general audiences about dating culture, digital safety, and queer life. In April 2026 he was an invited panelist at the United Nations, at a side event of the 59th Session of the Commission on Population and Development, on how online dating is reshaping family formation.</p>
-                    
-                    <p>His training spans the areas the work draws on together: a bachelor’s in sociology and anthropology, a master’s in education policy, a doctorate in health promotion and education, and credentialing as a Master Certified Health Education Specialist. That combination is why the research moves between social context, measurement, platform policy, and what can actually be taught in a classroom.</p>
+                    <p>His current projects extend that work to platform safety policy, to the people least able to ask for help, and to harm from AI agents. Alongside the research, he writes for general audiences about dating culture, digital safety, and queer life.</p>
                     <p><a href="Vincent_Jones_CV.pdf" target="_blank" rel="noopener" style="color: var(--rich-teal); font-weight: 600;">Download curriculum vitae (PDF) &rarr;</a></p>
 
 
@@ -1484,42 +1491,32 @@
                     <div class="stat"><span class="stat-num">0 of 24</span><span class="stat-label">platforms explain what happens after a report</span></div>
                     <div class="stat"><span class="stat-num">71%</span><span class="stat-label">of platforms charge for at least one safety feature</span></div>
                 </div>
-                <p>Dr. Jones leads a research program on what happens to people on dating apps, who gets hurt most, and what actually protects them. With colleagues at York College and Lehman College, he developed two instruments: the Dating-App Interpersonal Harm Scale (DIHS-6D), which asks about six kinds of harm, both how often each happens and how much it hurts, and the Dating-App Harm Response Self-Efficacy Scale (DAHRSES), which measures confidence in responding.</p>
+                <p>With colleagues at York College and Lehman College, Dr. Jones developed two instruments: the Dating-App Interpersonal Harm Scale (DIHS-6D), which asks about six kinds of harm, both how often each happens and how much it hurts, and the Dating-App Harm Response Self-Efficacy Scale (DAHRSES), which measures confidence in responding.</p>
                 <p>The most common harms turned out to be the least distressing, and the rarest the most. The harms that hurt most, pressure after saying no and being tracked or found offline, are the ones blocking and reporting reach least. Harm concentrated among women, people of color, sexual and gender minorities, and people who conceal their app use. Confidence in responding predicted protective action over and above how much harm a person had experienced, which means part of the answer can be taught.</p>
             </div>
 
-            <div class="publication">
-                <h3>Can People Tell? Measuring Vulnerability to AI Agent Manipulation in Online Dating</h3>
-                <p class="meta">Amazon Research Awards proposal, Fall 2026 | Under review | With Dr. Thitima Srivatanakul</p>
-                <p>With Dr. Thitima Srivatanakul, I am proposing a study of how well people recognize manipulation by artificial intelligence (AI) scammer agents on dating apps, and whether an AI safety coach helps more than the standard warnings platforms show today. The project would extend my validated dating app harm and self-efficacy scales to AI agents and release an open benchmark comparing human judgment with commercial safety filters.</p>
-            </div>
-
-            <div class="publication">
-                <h3>Confident but Deceived: Measuring and Strengthening Older Adults' Defenses Against AI-Enabled Fraud</h3>
-                <p class="meta">National Institute of Justice proposal, 2026 | Under review | With Dr. Thitima Srivatanakul</p>
-                <p>Older adults often know a great deal about scams and still get caught, because they rarely learn how good their own judgment is. This proposed study would measure the gap between how confident people feel and how well they actually spot scams written by people and by AI, using a national survey, and then test whether a short lesson, a warning label, or an AI coach that gives feedback on their own choices closes that gap. The project extends the dating app harm and self-efficacy scales to fraud against older adults.</p>
-            </div>
-
-            <div class="publication">
-                <h3>Measuring AI Agent Harm and Detection Confidence in Online Dating</h3>
-                <p class="meta">PSC-CUNY Research Award proposal, Cycle 58 | Under review</p>
-                <p>This proposed study would adapt the validated harm and self-efficacy scales to harm from AI agents in online dating and test them with adults across the lifespan.</p>
+            <div class="publication proposals">
+                <h3>Proposals Under Review</h3>
+                <ul class="proposal-list">
+                    <li><b>Can People Tell? Measuring Vulnerability to AI Agent Manipulation in Online Dating.</b> <span class="meta">Amazon Research Awards, Fall 2026, with Dr. Thitima Srivatanakul.</span> Tests how well people recognize manipulation by AI scammer agents on dating apps, and whether an AI safety coach helps more than standard platform warnings.</li>
+                    <li><b>Confident but Deceived: Measuring and Strengthening Older Adults' Defenses Against AI-Enabled Fraud.</b> <span class="meta">National Institute of Justice, 2026, with Dr. Thitima Srivatanakul.</span> Measures the gap between how confident older adults feel and how well they spot scams written by people and by AI, then tests brief ways to close it.</li>
+                    <li><b>Measuring AI Agent Harm and Detection Confidence in Online Dating.</b> <span class="meta">PSC-CUNY Research Award, Cycle 58.</span> Adapts the harm and self-efficacy scales to harm from AI agents and tests them with adults across the lifespan.</li>
+                </ul>
             </div>
 
             <div class="portfolio-preview">
                 <div class="portfolio-head"><h3>Dating App Research Portfolio</h3><a href="research-portfolio.html">View the full portfolio &rarr;</a></div>
-                <p class="portfolio-intro">Eight manuscripts examining digital harm, queer space, race, platform safety, and measurement science in dating applications.</p>
-                <p class="swipe-hint" aria-hidden="true">Swipe to see all eight &rarr;</p>
-                <div class="portfolio-cards">
-                    <a class="pcard" href="research-portfolio.html#paper-01"><span class="pcard-num">01</span><h4>Digital Hetrification and Double Displacement</h4><p class="pcard-authors">Vincent Jones II, Ed.D.; Laurie Essig, Ph.D.</p><p>When straight users flood queer dating spaces like Grindr, they bring mainstream norms with them and erode what made those spaces safe in the first place. We call this digital hetrification.</p><span class="pcard-more">Read more &rarr;</span></a>
-                    <a class="pcard" href="research-portfolio.html#paper-02"><span class="pcard-num">02</span><h4>Safer Than Before?</h4><p class="pcard-authors">Vincent Jones II, Ed.D.; Celeta Vanderpool, MA; Erela Datuowei; Apeksha Mewani, Ed.D.; Erin Toussaint Jacques, Ph.D., Ed.D.</p><p>We tracked safety features across 24 dating platforms over a year. Not one protects users after they report abuse, and most charge extra for basic safety tools.</p><span class="pcard-more">Read more &rarr;</span></a>
-                    <a class="pcard" href="research-portfolio.html#paper-03"><span class="pcard-num">03</span><h4>Risk Factors, Protective Action, and the Frequency to Distress Dissociation</h4><p class="pcard-authors">Vincent Jones II, Ed.D.; Erin Toussaint Jacques, Ph.D., Ed.D.; Apeksha Mewani, Ed.D.</p><p>The harms that happen most often on dating apps are not the ones that hurt people the most. We call this the frequency to distress dissociation, and it means platforms are measuring the wrong things.</p><span class="pcard-more">Read more &rarr;</span></a>
-                    <a class="pcard" href="research-portfolio.html#paper-04"><span class="pcard-num">04</span><h4>Development and Validation of the DIHS-6D</h4><p class="pcard-authors">Vincent Jones II, Ed.D.; Erin Toussaint Jacques, Ph.D., Ed.D.; Apeksha Mewani, Ed.D.</p><p>The first validated tool designed to measure what actually happens to people on dating apps, covering six domains of harm from harassment to stalking. No such instrument existed before.</p><span class="pcard-more">Read more &rarr;</span></a>
-                    <a class="pcard" href="research-portfolio.html#paper-05"><span class="pcard-num">05</span><h4>Development and Validation of the DAHRSES</h4><p class="pcard-authors">Vincent Jones II, Ed.D.; Erin Toussaint Jacques, Ph.D., Ed.D.; Apeksha Mewani, Ed.D.</p><p>A tool that measures whether people believe they can handle harmful situations on dating apps. Those who do are more likely to take protective action, which means these skills can be taught.</p><span class="pcard-more">Read more &rarr;</span></a>
-                    <a class="pcard" href="research-portfolio.html#paper-06"><span class="pcard-num">06</span><h4>What Doesn't Kill You Does Not Make You Stronger</h4><p class="pcard-authors">Vincent Jones II, Ed.D.; Khalid J. Tellis, MS.Ed., MSSW; Apeksha Mewani, Ed.D.</p><p>Users who faced many different kinds of harm on dating apps felt less able to respond, even when the harm they faced was no more intense. The range of harm was associated with confidence while its intensity was not.</p><span class="pcard-more">Read more &rarr;</span></a>
-                    <a class="pcard" href="research-portfolio.html#paper-07"><span class="pcard-num">07</span><h4>The Black Safety Tax</h4><p class="pcard-authors">Vincent Jones II, Ed.D.; Khalid J. Tellis, MS.Ed., MSSW; Apeksha Mewani, Ed.D.</p><p>Black dating app users take more steps to protect themselves than other users. Part of that extra effort remains even at equal levels of harm and confidence, a hidden cost we call the Black safety tax.</p><span class="pcard-more">Read more &rarr;</span></a>
-                    <a class="pcard" href="research-portfolio.html#paper-08"><span class="pcard-num">08</span><h4>Overlooked</h4><p class="pcard-authors">Vincent Jones II, Ed.D.; Khalid J. Tellis, MS.Ed., MSSW; Apeksha Mewani, Ed.D.</p><p>Black men on dating apps face harm at levels close to those women report, including fetishizing comments and romance scams. Their protective responses and bother ratings look more like those of other men, which makes their risk easy to miss.</p><span class="pcard-more">Read more &rarr;</span></a>
-                </div>
+                <p class="portfolio-intro">Eight manuscripts on digital harm, queer space, race, platform safety, and measurement. Choose one to read its summary.</p>
+                <ol class="portfolio-list">
+                    <li><a href="research-portfolio.html#paper-01"><span class="pcard-num">01</span>Digital Hetrification and Double Displacement</a></li>
+                    <li><a href="research-portfolio.html#paper-02"><span class="pcard-num">02</span>Safer Than Before?</a></li>
+                    <li><a href="research-portfolio.html#paper-03"><span class="pcard-num">03</span>Risk Factors, Protective Action, and the Frequency to Distress Dissociation</a></li>
+                    <li><a href="research-portfolio.html#paper-04"><span class="pcard-num">04</span>Development and Validation of the DIHS-6D</a></li>
+                    <li><a href="research-portfolio.html#paper-05"><span class="pcard-num">05</span>Development and Validation of the DAHRSES</a></li>
+                    <li><a href="research-portfolio.html#paper-06"><span class="pcard-num">06</span>What Doesn't Kill You Does Not Make You Stronger</a></li>
+                    <li><a href="research-portfolio.html#paper-07"><span class="pcard-num">07</span>The Black Safety Tax</a></li>
+                    <li><a href="research-portfolio.html#paper-08"><span class="pcard-num">08</span>Overlooked</a></li>
+                </ol>
             </div>
 
             <p class="pub-more pub-more-home"><a href="publications.html">All publications &rarr;</a> &nbsp;&middot;&nbsp; <a href="Vincent_Jones_CV.pdf" target="_blank" rel="noopener">CV &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://orcid.org/0000-0002-1220-6976" target="_blank" rel="noopener">ORCID &rarr;</a></p>
