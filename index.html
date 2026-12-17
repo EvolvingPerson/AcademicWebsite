@@ -430,6 +430,23 @@
             font-weight: 600;
             margin-bottom: 1.25rem;
         }
+        .about-trio { display: grid; grid-template-columns: 330px 1.2fr 1fr; gap: 2.75rem; align-items: start; }
+        .about-trio .edu-photo { margin: 0; }
+        .about-trio .edu-photo img { aspect-ratio: 2 / 3; }
+        .about-trio .about-text p { margin-bottom: 1.1rem; font-size: 1rem; line-height: 1.75; }
+        .about-trio .education-text { padding-left: 2.5rem; border-left: 1px solid var(--border-light); }
+        .about-trio .education-text h3 { margin-top: 0; }
+        .about-trio .credentials { grid-template-columns: 1fr; gap: 0.8rem; margin-top: 0; padding-top: 0; border-top: none; }
+        @media (max-width: 1100px) {
+            .about-trio { grid-template-columns: 220px 1fr; }
+            .about-trio .education-text { grid-column: 1 / -1; padding-left: 0; border-left: 0; padding-top: 2rem; border-top: 1px solid var(--border-light); }
+            .about-trio .credentials { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            .about-trio { grid-template-columns: 1fr; gap: 2rem; }
+            .about-trio .edu-photo { max-width: 240px; }
+            .about-trio .credentials { grid-template-columns: 1fr; }
+        }
         .edu-row { display: grid; grid-template-columns: 240px 1fr; gap: 3.5rem; align-items: center; margin-top: 2.25rem; padding-top: 2.25rem; border-top: 1px solid var(--border-light); }
         .about-solo { display: block; }
         .about-solo .about-text { max-width: 980px; }
@@ -1342,6 +1359,7 @@
         .portfolio-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 1.5rem; }
         .portfolio-list a { display: flex; align-items: baseline; gap: 0.75rem; padding: 0.8rem 1rem; border: 1px solid var(--border-light); border-left: 4px solid var(--primary-navy); border-radius: 10px; background: var(--bg-white); color: var(--primary-navy); font-family: var(--serif); font-weight: 600; font-size: 1.05rem; line-height: 1.35; text-decoration: none; transition: border-color 0.2s, box-shadow 0.2s; }
         .portfolio-list a:hover { border-left-color: var(--gold-accent); box-shadow: 0 4px 20px rgba(8, 145, 178, 0.1); }
+        .portfolio-list a::before { content: ""; flex: 0 0 auto; width: 0.55rem; height: 0.55rem; background: var(--gold-accent); transform: rotate(45deg) translateY(-0.1rem); border-radius: 1px; }
         .portfolio-list .pcard-num { flex: 0 0 auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin-bottom: 0; }
         .proposal-list { list-style: none; display: grid; gap: 1rem; }
         .proposal-list li { line-height: 1.65; color: var(--text-body); padding-left: 1rem; border-left: 3px solid var(--gold-accent); }
@@ -1457,28 +1475,22 @@
     <section id="about" class="about">
         <div class="container">
             <h2>About</h2>
-            <div class="about-content about-solo">
+            <div class="about-trio">
+                <figure class="edu-photo">
+                    <img src="graduation-photo.jpg" alt="Dr. Vincent Jones II in doctoral regalia at Teachers College, Columbia University" loading="lazy">
+                </figure>
                 <div class="about-text">
-                    <p>Dr. Vincent Jones II is an Assistant Professor of Community Health and Director of the Health Promotion Center at York College, The City University of New York. His research sits at the intersection of e-health, digital environments, and public health equity. He studies what happens to people on dating apps: how often harm occurs, how much it hurts, who is affected most, and what helps people respond.</p>
+                    <p>Dr. Vincent Jones II is an Assistant Professor of Community Health and Director of the Health Promotion Center at York College, The City University of New York. His research sits at the intersection of e&#8209;health, digital environments, and public health equity. He studies what happens to people on dating apps: how often harm occurs, how much it hurts, who is affected most, and what helps people respond.</p>
                     
-                    <p>His current projects extend that work to platform safety policy, to the people least able to ask for help, and to harm from AI agents. Alongside the research, he writes for general audiences about dating culture, digital safety, and queer life.</p>
+                    <p>With colleagues at York College and Lehman College, he built the Dating-App Interpersonal Harm Scale (DIHS-6D), which records how often six kinds of harm happen and how much they hurt, and the Dating-App Harm Response Self-Efficacy Scale (DAHRSES), which measures confidence in responding. He also helped adapt the Prolonged Grief-13-Revised scale for Hindi speakers (PG-13-R-H).</p>
+                    <p>His current projects extend that work to platform safety policy, to the people least able to ask for help, and to harm from AI agents, including a proposed study with Dr. Thitima Srivatanakul on how older adults spot scams written by AI. Alongside the research, he writes for general audiences about dating culture, digital safety, and queer life.</p>
                     <p class="cv-link"><a href="Vincent_Jones_CV.pdf" target="_blank" rel="noopener" style="color: var(--rich-teal); font-weight: 600;">Download curriculum vitae (PDF) &rarr;</a></p>
 
 
                 </div>
-            </div>
-            <div class="edu-row">
-                <figure class="edu-photo">
-                    <img src="graduation-photo.jpg" alt="Dr. Vincent Jones II in doctoral regalia at Teachers College, Columbia University" loading="lazy">
-                </figure>
                 <div class="education-text">
                     <h3>Education and Credentials</h3>
                             <div class="credentials">
-                                <div class="credential">
-                                    <span class="credential-abbr">MPH <span class="credential-status">(in progress)</span></span>
-                                    <a class="credential-field" href="https://sph.cuny.edu" target="_blank" rel="noopener">Biostatistics and Epidemiology</a>
-                                    <span class="credential-place">CUNY Graduate School of Public Health and Health Policy</span>
-                                </div>
                                 <div class="credential">
                                     <span class="credential-abbr">Ed.D.</span>
                                     <a class="credential-field" href="https://www.tc.columbia.edu/health-studies-applied-educational-psychology/health-education/" target="_blank" rel="noopener">Health Promotion and Education</a>
@@ -1488,6 +1500,11 @@
                                     <span class="credential-abbr">M.A.</span>
                                     <a class="credential-field" href="https://www.tc.columbia.edu/education-policy-and-social-analysis/" target="_blank" rel="noopener">Education Policy</a>
                                     <span class="credential-place">Teachers College, Columbia University, 2014</span>
+                                </div>
+                                <div class="credential">
+                                    <span class="credential-abbr">MPH <span class="credential-status">(in progress)</span></span>
+                                    <a class="credential-field" href="https://sph.cuny.edu" target="_blank" rel="noopener">Biostatistics and Epidemiology</a>
+                                    <span class="credential-place">CUNY Graduate School of Public Health and Health Policy</span>
                                 </div>
                                 <div class="credential">
                                     <span class="credential-abbr">B.A.</span>
@@ -1542,17 +1559,16 @@
 
             <div class="portfolio-preview">
                 <div class="portfolio-head"><h3>Dating App Research Portfolio</h3><a href="research-portfolio.html">View the full portfolio &rarr;</a></div>
-                <p class="portfolio-intro">Eight manuscripts on digital harm, queer space, race, platform safety, and measurement. Choose one to read its summary.</p>
-                <ol class="portfolio-list">
-                    <li><a href="research-portfolio.html#paper-01"><span class="pcard-num">01</span>Digital Hetrification and Double Displacement</a></li>
-                    <li><a href="research-portfolio.html#paper-02"><span class="pcard-num">02</span>Safer Than Before?</a></li>
-                    <li><a href="research-portfolio.html#paper-03"><span class="pcard-num">03</span>Risk Factors, Protective Action, and the Frequency to Distress Dissociation</a></li>
-                    <li><a href="research-portfolio.html#paper-04"><span class="pcard-num">04</span>Development and Validation of the DIHS-6D</a></li>
-                    <li><a href="research-portfolio.html#paper-05"><span class="pcard-num">05</span>Development and Validation of the DAHRSES</a></li>
-                    <li><a href="research-portfolio.html#paper-06"><span class="pcard-num">06</span>What Doesn't Kill You Does Not Make You Stronger</a></li>
-                    <li><a href="research-portfolio.html#paper-07"><span class="pcard-num">07</span>The Black Safety Tax</a></li>
-                    <li><a href="research-portfolio.html#paper-08"><span class="pcard-num">08</span>Overlooked</a></li>
-                </ol>
+                <p class="portfolio-intro">Selected manuscripts on digital harm, race, platform safety, and measurement. Choose one to read its summary.</p>
+                <ul class="portfolio-list">
+                    <li><a href="research-portfolio.html#paper-02">Safer Than Before?</a></li>
+                    <li><a href="research-portfolio.html#paper-03">Risk Factors, Protective Action, and the Frequency to Distress Dissociation</a></li>
+                    <li><a href="research-portfolio.html#paper-04">Development and Validation of the DIHS-6D</a></li>
+                    <li><a href="research-portfolio.html#paper-05">Development and Validation of the DAHRSES</a></li>
+                    <li><a href="research-portfolio.html#paper-06">What Doesn't Kill You Does Not Make You Stronger</a></li>
+                    <li><a href="research-portfolio.html#paper-07">The Black Safety Tax</a></li>
+                    <li><a href="research-portfolio.html#paper-08">Overlooked</a></li>
+                </ul>
             </div>
 
             <p class="pub-more pub-more-home"><a href="publications.html">All publications &rarr;</a> &nbsp;&middot;&nbsp; <a href="Vincent_Jones_CV.pdf" target="_blank" rel="noopener">CV &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://orcid.org/0000-0002-1220-6976" target="_blank" rel="noopener">ORCID &rarr;</a></p>
