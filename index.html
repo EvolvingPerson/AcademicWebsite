@@ -433,6 +433,7 @@
         .edu-row { display: grid; grid-template-columns: 240px 1fr; gap: 3.5rem; align-items: center; margin-top: 2.25rem; padding-top: 2.25rem; border-top: 1px solid var(--border-light); }
         .about-solo { display: block; }
         .about-solo .about-text { max-width: 980px; }
+        .credential-status { font-size: 0.8em; font-weight: 500; color: var(--text-light); }
         .edu-row .credentials { margin-top: 0; padding-top: 0; border-top: none; }
         .edu-photo img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center bottom; border-radius: 12px; box-shadow: 0 4px 40px rgba(0,0,0,0.06); }
         @media (max-width: 1024px) { .edu-row { grid-template-columns: 1fr; gap: 2rem; } .edu-photo { max-width: 240px; order: -1; } }
@@ -1473,6 +1474,11 @@
                 <div class="education-text">
                     <h3>Education and Credentials</h3>
                             <div class="credentials">
+                                <div class="credential">
+                                    <span class="credential-abbr">MPH <span class="credential-status">(in progress)</span></span>
+                                    <a class="credential-field" href="https://sph.cuny.edu" target="_blank" rel="noopener">Biostatistics and Epidemiology</a>
+                                    <span class="credential-place">CUNY Graduate School of Public Health and Health Policy</span>
+                                </div>
                                 <div class="credential">
                                     <span class="credential-abbr">Ed.D.</span>
                                     <a class="credential-field" href="https://www.tc.columbia.edu/health-studies-applied-educational-psychology/health-education/" target="_blank" rel="noopener">Health Promotion and Education</a>
