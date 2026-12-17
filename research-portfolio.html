@@ -307,6 +307,30 @@
         footer p { color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem; }
         footer a { text-decoration: none; font-weight: 500; }
 
+
+        /* Paper tabs */
+        .tabs-section { padding: 3rem 3rem 0; scroll-margin-top: 80px; }
+        .tabs-section .container { text-align: center; }
+        .tabs-section .tabs-intro { color: var(--text-light); font-size: 0.95rem; margin-bottom: 1rem; }
+        .paper-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; }
+        .paper-tab { font: inherit; font-size: 0.86rem; font-weight: 600; color: var(--primary-navy); background: var(--bg-white); border: 1px solid var(--border-light); border-radius: 999px; padding: 0.45rem 0.8rem; cursor: pointer; transition: background 0.2s, border-color 0.2s, color 0.2s; }
+        .paper-tab .tab-num { color: var(--gold-text); margin-right: 0.35rem; }
+        .paper-tab:hover { border-color: var(--rich-teal); }
+        .paper-tab[aria-selected="true"] { background: var(--primary-navy); border-color: var(--primary-navy); color: var(--bg-white); }
+        .paper-tab[aria-selected="true"] .tab-num { color: var(--gold-accent); }
+        .paper-tab:focus-visible { outline: 3px solid var(--gold-accent); outline-offset: 2px; }
+        .tabs-on .paper-panel { background: var(--bg-white); border: 0; padding-top: 2.75rem; }
+        .paper-pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border-light); }
+        .paper-pager button { font: inherit; font-size: 0.95rem; font-weight: 600; color: var(--rich-teal); background: none; border: 0; cursor: pointer; text-align: left; padding: 0.25rem 0; }
+        .paper-pager button.next { margin-left: auto; text-align: right; }
+        .paper-pager button:hover { text-decoration: underline; }
+        @media (max-width: 768px) {
+            .tabs-section { padding: 2.5rem 1rem 0; }
+            .paper-tabs { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 -1rem; padding: 0 1rem 0.5rem; }
+            .paper-tabs::-webkit-scrollbar { display: none; }
+            .paper-tab { white-space: nowrap; flex: 0 0 auto; }
+        }
+
         @media (max-width: 1024px) {
             nav ul { gap: 1.6rem; }
             .paper-cards { grid-template-columns: 1fr 1fr; }
@@ -437,8 +461,25 @@
         </div>
     </section>
 
+    <!-- Paper tabs -->
+    <section class="tabs-section" id="papers" hidden>
+        <div class="container">
+            <p class="tabs-intro">Choose a paper to read its summary.</p>
+            <div class="paper-tabs" role="tablist" aria-label="Papers">
+                <button type="button" class="paper-tab" role="tab" id="tab-01" aria-controls="paper-01" aria-selected="false" data-paper="paper-01"><span class="tab-num">01</span>Digital Hetrification</button>
+                <button type="button" class="paper-tab" role="tab" id="tab-02" aria-controls="paper-02" aria-selected="false" data-paper="paper-02"><span class="tab-num">02</span>Safer Than Before?</button>
+                <button type="button" class="paper-tab" role="tab" id="tab-03" aria-controls="paper-03" aria-selected="false" data-paper="paper-03"><span class="tab-num">03</span>Frequency and Distress</button>
+                <button type="button" class="paper-tab" role="tab" id="tab-04" aria-controls="paper-04" aria-selected="false" data-paper="paper-04"><span class="tab-num">04</span>DIHS-6D</button>
+                <button type="button" class="paper-tab" role="tab" id="tab-05" aria-controls="paper-05" aria-selected="false" data-paper="paper-05"><span class="tab-num">05</span>DAHRSES</button>
+                <button type="button" class="paper-tab" role="tab" id="tab-06" aria-controls="paper-06" aria-selected="false" data-paper="paper-06"><span class="tab-num">06</span>Polyvictimization</button>
+                <button type="button" class="paper-tab" role="tab" id="tab-07" aria-controls="paper-07" aria-selected="false" data-paper="paper-07"><span class="tab-num">07</span>Black Safety Tax</button>
+                <button type="button" class="paper-tab" role="tab" id="tab-08" aria-controls="paper-08" aria-selected="false" data-paper="paper-08"><span class="tab-num">08</span>Overlooked</button>
+            </div>
+        </div>
+    </section>
+
     <!-- Paper 01 -->
-    <section id="paper-01">
+    <section id="paper-01" class="paper-panel" role="tabpanel" aria-labelledby="tab-01">
         <div class="container">
             <span class="label">Paper 01 · Queer digital space</span>
             <h2>Digital Hetrification and Double Displacement</h2>
@@ -482,7 +523,7 @@
     </section>
 
     <!-- Paper 02 -->
-    <section id="paper-02" class="alt">
+    <section id="paper-02" class="paper-panel alt" role="tabpanel" aria-labelledby="tab-02">
         <div class="container">
             <span class="label">Paper 02 · Platform safety policy</span>
             <h2>Safer Than Before?</h2>
@@ -529,7 +570,7 @@
     </section>
 
     <!-- Paper 03 -->
-    <section id="paper-03">
+    <section id="paper-03" class="paper-panel" role="tabpanel" aria-labelledby="tab-03">
         <div class="container">
             <span class="label">Paper 03 · Risk and protective action</span>
             <h2>Risk Factors, Protective Action, and the Frequency to Distress Dissociation</h2>
@@ -578,7 +619,7 @@
     </section>
 
     <!-- Paper 04 -->
-    <section id="paper-04" class="alt">
+    <section id="paper-04" class="paper-panel alt" role="tabpanel" aria-labelledby="tab-04">
         <div class="container">
             <span class="label">Paper 04 · Measurement</span>
             <h2>Development and Validation of the DIHS-6D</h2>
@@ -624,7 +665,7 @@
     </section>
 
     <!-- Paper 05 -->
-    <section id="paper-05">
+    <section id="paper-05" class="paper-panel" role="tabpanel" aria-labelledby="tab-05">
         <div class="container">
             <span class="label">Paper 05 · Self-efficacy</span>
             <h2>Development and Validation of the DAHRSES</h2>
@@ -658,7 +699,7 @@
     </section>
 
     <!-- Paper 06 -->
-    <section id="paper-06" class="alt">
+    <section id="paper-06" class="paper-panel alt" role="tabpanel" aria-labelledby="tab-06">
         <div class="container">
             <span class="label">Paper 06 · Polyvictimization and confidence</span>
             <h2>What Doesn't Kill You Does Not Make You Stronger</h2>
@@ -694,7 +735,7 @@
     </section>
 
     <!-- Paper 07 -->
-    <section id="paper-07">
+    <section id="paper-07" class="paper-panel" role="tabpanel" aria-labelledby="tab-07">
         <div class="container">
             <span class="label">Paper 07 · Race and protective labor</span>
             <h2>The Black Safety Tax</h2>
@@ -730,7 +771,7 @@
     </section>
 
     <!-- Paper 08 -->
-    <section id="paper-08" class="alt">
+    <section id="paper-08" class="paper-panel alt" role="tabpanel" aria-labelledby="tab-08">
         <div class="container">
             <span class="label">Paper 08 · Black men</span>
             <h2>Overlooked</h2>
@@ -793,5 +834,89 @@
         <p>&copy; 2026 Dr. Vincent Jones II</p>
         <p><a href="index.html">Home</a> &middot; <a href="mailto:vjones1@york.cuny.edu">vjones1@york.cuny.edu</a> &middot; <a href="Vincent_Jones_CV.pdf" target="_blank" rel="noopener">Curriculum vitae</a> &middot; <a href="https://www.linkedin.com/in/vincentjonesii/" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://orcid.org/0000-0002-1220-6976" target="_blank" rel="noopener">ORCID</a></p>
     </footer>
+
+    <script>
+    (function () {
+        var tabBar = document.getElementById('papers');
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.paper-tab'));
+        var panels = Array.prototype.slice.call(document.querySelectorAll('.paper-panel'));
+        if (!tabBar || !tabs.length) return;
+        document.body.classList.add('tabs-on');
+        tabBar.hidden = false;
+
+        panels.forEach(function (panel, i) {
+            var pager = document.createElement('div');
+            pager.className = 'paper-pager';
+            if (i > 0) pager.appendChild(makePagerButton('prev', i - 1));
+            if (i < panels.length - 1) pager.appendChild(makePagerButton('next', i + 1));
+            panel.querySelector('.container').appendChild(pager);
+        });
+
+        function makePagerButton(kind, target) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = kind;
+            var label = tabs[target].textContent.replace(/^(\d\d)/, '$1 ');
+            b.innerHTML = kind === 'prev' ? '&larr; ' + label : label + ' &rarr;';
+            b.addEventListener('click', function () { show(panels[target].id, true); });
+            return b;
+        }
+
+        function show(id, scroll) {
+            var found = false;
+            panels.forEach(function (panel) {
+                var on = panel.id === id;
+                panel.hidden = !on;
+                if (on) found = true;
+            });
+            if (!found) { panels[0].hidden = false; id = panels[0].id; }
+            tabs.forEach(function (tab) {
+                var on = tab.getAttribute('data-paper') === id;
+                tab.setAttribute('aria-selected', on ? 'true' : 'false');
+                tab.tabIndex = on ? 0 : -1;
+                if (on && tab.scrollIntoView && window.innerWidth <= 768) {
+                    tab.parentNode.scrollLeft = tab.offsetLeft - 16;
+                }
+            });
+            if (history.replaceState) history.replaceState(null, '', '#' + id);
+            if (scroll) scrollToTabs(true);
+        }
+
+        function scrollToTabs(smooth) {
+            var nav = document.querySelector('nav');
+            var navH = nav ? nav.getBoundingClientRect().height : 0;
+            var y = tabBar.getBoundingClientRect().top + window.pageYOffset - navH - 8;
+            window.scrollTo({ top: y, behavior: smooth ? 'smooth' : 'instant' });
+        }
+
+        tabs.forEach(function (tab, i) {
+            tab.addEventListener('click', function () { show(tab.getAttribute('data-paper'), false); });
+            tab.addEventListener('keydown', function (e) {
+                var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : null;
+                if (j === null) return;
+                j = (j + tabs.length) % tabs.length;
+                tabs[j].focus();
+                show(tabs[j].getAttribute('data-paper'), false);
+                e.preventDefault();
+            });
+        });
+
+        document.addEventListener('click', function (e) {
+            var a = e.target.closest && e.target.closest('a[href^="#paper-"]');
+            if (!a) return;
+            e.preventDefault();
+            show(a.getAttribute('href').slice(1), true);
+        });
+
+        var start = location.hash.replace('#', '');
+        if (/^paper-0\d$/.test(start)) {
+            show(start, false);
+            window.addEventListener('load', function () { setTimeout(function () { scrollToTabs(false); }, 0); });
+        } else {
+            show(panels[0].id, false);
+            if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+        }
+    })();
+    </script>
 </body>
 </html>
